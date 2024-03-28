@@ -30,7 +30,7 @@ PLAN TO ACHIEVE
 - We want to create a functional collision detection algorithm and simulation that can be parallelized
 - We want to experiment with OMP, guided and dynamic scheduling, and GPU Programming in CUDA to further improve performance and parallel speedup. 
 - For a demo, we hope to have speedup graphs along with verbal analysis/tables to represent the parallel code’s improvement over the sequential version across different versions, across different nodes and variables, with GPU and CPU, etc.
-- We have no idea what speedups to expect, and these entirely depend on the simulation scene anyways.  However, we do want to reach using 128 cores in OMP without seeing any dropoff in every setting.  On the GPU
+- We have no idea what speedups to expect, and these entirely depend on the simulation scene anyways.  However, we do want to reach using 128 cores in OMP without seeing any dropoff in every setting. 
 
 HOPE TO ACHIEVE
 - If we have extra time, we can try to further experiment with different methods of parallelizing the code (beyond just OMP and CUDA)
