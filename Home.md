@@ -42,11 +42,12 @@ HOPE TO ACHIEVE
 
 We decided to use C++, since it supports CUDA and OMP functionality. We have also been using these functionalities in class, so it’s sensible that we try to apply it to a project of our choosing.
 
-|        |                                                                                                                                    |
-| ------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+
 | Week   | Goals                                                                                                                              |
+| ------ | ---------------------------------------------------------------------------------------------------------------------------------- |
 | Apr 1  | Build simulation and narrow-phase detection, conduct lit. review and research. Look at various collision detection algos/contexts. |
 | Apr 8  | Finish building non-parallel broad-phase, do more research                                                                         |
 | Apr 15 | Use OMP to parallelize collision detection, try using guided/dynamic scheduling, run experiments and analyze via PSC               |
 | Apr 22 | Use CUDA to parallelize collision detection, try to see if you can beat or equal OMP, run experiments and analyze via GHC          |
 | Apr 27 | Create presentation, visualizations, poster                                                                                        |
+
