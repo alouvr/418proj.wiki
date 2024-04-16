@@ -1,1 +1,1 @@
-Welcome to the 418proj wiki!
+Welcome to the project page for Mae and Ray's 15418 Project!
