@@ -1,6 +1,7 @@
-##### URL: [https://github.com/alouvr/418proj/wiki/Milestone-Report](https://github.com/alouvr/418proj/wiki/Milestone-Report)
+### URL
+[https://github.com/alouvr/418proj/wiki/Milestone-Report](https://github.com/alouvr/418proj/wiki/Milestone-Report)
 
-##### REVISED SCHEDULE
+### REVISED SCHEDULE
 
 | Date | Task (Complete by Date)                                                                                                                                      |
 | ---- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -13,7 +14,7 @@
 
   
 
-#### COMPLETED SO FAR
+### COMPLETED SO FAR
 
   
 
@@ -25,7 +26,7 @@ We are currently debugging our sequential implementation, and just realized that
 
   
 
-#### GOALS AND DELIVERABLES
+### GOALS AND DELIVERABLES
   
 We still believe that we can achieve most of, if not all, of the “plan to have” goals we originally thought of for the . For the “hope to achieve,” we want to create a 2D illustration for how the algorithm works in order to express the intuition for the poster session. If we have issues with the CUDA implementation, we will let instructors know, and hopefully we can make a plan and rescope the project then.
 
@@ -40,13 +41,13 @@ We still believe that we can achieve most of, if not all, of the “plan to have
 - Create a 2D visualization/animation that can intuitively convey how the collision detection is being computed across timesteps for the presentation/poster.
     
 
-#### POSTER SESSION EXPECTATIONS
+### POSTER SESSION EXPECTATIONS
 
 We were originally planning on creating some type of visualization or animation that can intuitively convey how the collision detection is being computed across timesteps for the presentation/poster. We might still create a 2D graphic, but on a more simpler scale (a drawing as opposed to a directly correlated 3D animation) and only as a nice-to-have stretch goal for the poster as opposed to a priority. For the poster session, we will likely construct graphs and tables for the parallelization. We will have tables/graphs for the sequential implementation, OMP implementations and comparing different OMP strategies, and CUDA/GPU strategies.
 
   
 
-#### PRELIMINARY RESULTS
+### PRELIMINARY RESULTS
 
   
 
@@ -54,6 +55,6 @@ We were originally planning on creating some type of visualization or animation 
 
   
 
-#### ISSUES
+### ISSUES
 
 We think that finishing the sequential implementation should not generate issues, and we don’t think we will run into problems with the OMP parallelization. If we run into issues with CUDA parallelization or if we implement parallelization and the performance does not appear like it should, we will email/use piazza to ask the course staff for help. Generally, we think that we scoped the project so that we use resources that we learned how to use during the course of 418, so we don’t expect to have too many issues with obtaining resources.
