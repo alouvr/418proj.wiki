@@ -17,18 +17,16 @@
 ### COMPLETED SO FAR
 
   
-
 We spent some time researching the exact collision detection program that we needed. Based on the scope of this project and the objectives, we decided to use the algorithm described in [this](https://people.eecs.berkeley.edu/~jfc/mirtich/thesis/mirtichThesis.pdf) paper to shape our intuition. We are representing 3D objects as triangle meshes, and our input will be an array of triangles for each mesh. Based on this algorithm, we came up with some pseudocode which should inform our sequential implementation. Basically, for each object (array of meshes) in space, we calculate the bounding boxes for them, placing the meshes in a grid based on the center of their bounding box. Then, for each cell in the grid, we were originally planning to check each mesh against each other mesh and along with every mesh in an adjacent cell. When we check each box, we check first to see if the bounding boxes overlap, and then for the actual meshes themselves.
 
   
 
-We are currently debugging our sequential implementation, and just realized that there is a non-obvious optimization for the mesh-mesh checks that reduces the complexity of each check by an entire polynomial order, and are currently implementing this.  Somehow nothing we’ve read on this exact part of collision detection – mostly stackexchange threads – had mentioned this optimization.  We have also structured the code to work well with OpenMP without making any sequential time sacrificing, so getting OpenMP set up should be fairly frictionless when we get to that.  
-
+We are currently debugging our sequential implementation, and just realized that there is a non-obvious optimization for the mesh-mesh checks that reduces the complexity of each check by an entire polynomial order, and are currently implementing this.  Somehow nothing we’ve read on this exact part of collision detection – mostly stackexchange threads – had mentioned this optimization.  We have also structured the code to work well with OpenMP without making any sequential time sacrificing, so getting OpenMP set up should be fairly frictionless when we get to that.
   
 
 ### GOALS AND DELIVERABLES
   
-We still believe that we can achieve most of, if not all, of the “plan to have” goals we originally thought of for the . For the “hope to achieve,” we want to create a 2D illustration for how the algorithm works in order to express the intuition for the poster session. If we have issues with the CUDA implementation, we will let instructors know, and hopefully we can make a plan and rescope the project then.
+We still believe that we can achieve most of, if not all, of the “plan to have” goals we originally thought of for the proposal. For the “hope to achieve,” we want to create a 2D illustration for how the algorithm works in order to express the intuition for the poster session. If we have issues with the CUDA implementation, we will let instructors know, and hopefully we can make a plan and rescope the project then. We want to:
 
 - Create a functional collision detection algorithm and simulation that can be parallelized
     
@@ -44,16 +42,6 @@ We still believe that we can achieve most of, if not all, of the “plan to have
 ### POSTER SESSION EXPECTATIONS
 
 We were originally planning on creating some type of visualization or animation that can intuitively convey how the collision detection is being computed across timesteps for the presentation/poster. We might still create a 2D graphic, but on a more simpler scale (a drawing as opposed to a directly correlated 3D animation) and only as a nice-to-have stretch goal for the poster as opposed to a priority. For the poster session, we will likely construct graphs and tables for the parallelization. We will have tables/graphs for the sequential implementation, OMP implementations and comparing different OMP strategies, and CUDA/GPU strategies.
-
-  
-
-### PRELIMINARY RESULTS
-
-  
-
-(If we finish sequential then post sequential results)
-
-  
 
 ### ISSUES
 
